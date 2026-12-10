@@ -1,16 +1,16 @@
 name = "Kami Chan Optimized"
 author = "mja00"
-version = "23.2.0"
+version = "24.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a163e6d3b8071576fe29351d9e9ae22a42c2f525d1ed1b3f104f1c9fcbe3971c"
+hash = "bea4434e0c0bbf550679cf56844b5f210179e6c52ed2d97db8e55c488d57575b"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.3"
+minecraft = "26.4"
 
 [options]
 acceptable-game-versions = []

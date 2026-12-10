@@ -1,13 +1,13 @@
 name = "Moonrise"
-filename = "Moonrise-Fabric-1.2.1+e53de7f.jar"
+filename = "Moonrise-Fabric-1.3.0-beta.1+78ac3f2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KOHu7RCS/versions/1z5ctm95/Moonrise-Fabric-1.2.1%2Be53de7f.jar"
+url = "https://cdn.modrinth.com/data/KOHu7RCS/versions/YbpXwgz1/Moonrise-Fabric-1.3.0-beta.1%2B78ac3f2.jar"
 hash-format = "sha512"
-hash = "6fca07f7c5fff31f21064d9486f3a9cece3948d27279524c20617305937fd12ef1e4cb8a78a2f8c3f4014bd2ccd9454e21968f89cc3ac64d2ad5a13f113e3c57"
+hash = "84566b8819fb5a68c8422de88fe3993349e37b48b518d3af449e79785803814be762d7d075025ecc1419545166bb5d6e1d845e7d3dca37fe9f53ec71a1a0d998"
 
 [update]
 [update.modrinth]
 mod-id = "KOHu7RCS"
-version = "1z5ctm95"
+version = "YbpXwgz1"

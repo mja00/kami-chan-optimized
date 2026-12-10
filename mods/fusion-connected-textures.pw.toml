@@ -1,13 +1,13 @@
 name = "Fusion (Connected Textures)"
-filename = "fusion-1.3.16-fabric-mc26.3.jar"
+filename = "fusion-1.3.17-fabric-mc26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/p19vrgc2/versions/wRjdAbXf/fusion-1.3.16-fabric-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/p19vrgc2/versions/Mx7iBf9L/fusion-1.3.17-fabric-mc26.4.jar"
 hash-format = "sha512"
-hash = "0b1d3e06f9f53fcaa661ae223fa8eb175dd5cbde58bb849c25ac0febbfbe59474d45a957a500f8b0e03f0934afb41c7b570acfdb6c914914db913478f4880518"
+hash = "a129a3c11cbeb6d4d11763732eb144f424a29fee00e0eeb8fee6d591d7de178a20ab69a72d064fe1fe51d13386b428353b6759150e51869b78dfa4c5a25b0ce9"
 
 [update]
 [update.modrinth]
 mod-id = "p19vrgc2"
-version = "wRjdAbXf"
+version = "Mx7iBf9L"
