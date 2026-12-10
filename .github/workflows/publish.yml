@@ -12,11 +12,11 @@ jobs:
     # This just needs to run packwiz modrinth export
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - name: Cache packwiz
         id: cache-packwiz
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: packwiz
           key: ${{ runner.os }}-packwiz
@@ -32,28 +32,22 @@ jobs:
         run: ./packwiz modrinth export
 
       - name: Upload modpack to GitHub
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Kami Chan Optimized
           path: Kami Chan Optimized-*.mrpack
 
       # Now we need to parse our pack.toml file to get some information
       - name: Parse pack.toml version
-        uses: SebRollen/toml-action@v1.2.0
         id: pack_version
-        with:
-          file: pack.toml
-          field: version
+        run: python3 -c "import tomllib; print('value=' + tomllib.load(open('pack.toml', 'rb'))['version'])" >> "$GITHUB_OUTPUT"
 
       - name: Parse pack.toml minecraft version
-        uses: SebRollen/toml-action@v1.2.0
         id: pack_minecraft
-        with:
-          file: pack.toml
-          field: versions.minecraft
+        run: python3 -c "import tomllib; print('value=' + tomllib.load(open('pack.toml', 'rb'))['versions']['minecraft'])" >> "$GITHUB_OUTPUT"
 
       - name: Publish to Modrinth (Main)
-        uses: Kir-Antipov/mc-publish@v3.3
+        uses: Kir-Antipov/mc-publish@v3.3.2
         id: publish-main
         # Only publish if we're on the main branch
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (!contains(github.event.head_commit.message, '[skip ci]') || contains(github.event.head_commit.message, '[ci skip]')) && (!contains(github.event.head_commit.message, '[skip modrinth]') || contains(github.event.head_commit.message, '[ci skip modrinth]'))
@@ -74,7 +68,7 @@ jobs:
             ${{ steps.pack_minecraft.outputs.value }}
 
       - name: Publish to Modrinth (Plus)
-        uses: Kir-Antipov/mc-publish@v3.3
+        uses: Kir-Antipov/mc-publish@v3.3.2
         id: publish-plus
         # Only publish if we're on the main branch
         if: github.ref == 'refs/heads/paper-chan-optimized-plus' && github.event_name != 'pull_request' && (!contains(github.event.head_commit.message, '[skip ci]') || contains(github.event.head_commit.message, '[ci skip]')) && (!contains(github.event.head_commit.message, '[skip modrinth]') || contains(github.event.head_commit.message, '[ci skip modrinth]'))
@@ -95,13 +89,13 @@ jobs:
             ${{ steps.pack_minecraft.outputs.value }}
 
       - name: Check for existing release
-        uses: insightsengineering/release-existence-action@v1.0.0
+        uses: insightsengineering/release-existence-action@v1.0.1
         id: release-existence
         with:
           release-tag: ${{ steps.pack_version.outputs.value }}
 
       - name: Create release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         # Don't attempt to re-release if the tag already exists
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (!contains(github.event.head_commit.message, '[skip ci]') || contains(github.event.head_commit.message, '[ci skip]')) && steps.release-existence.outputs.release-exists != 'true'
         with:
@@ -112,10 +106,10 @@ jobs:
       
       - name: Get current date in ISO 8601 format
         id: date
-        run: echo "date=$(date +'%Y-%m-%dT%H:%M:%S')" >> $GITHUB_OUTPUT
+        run: echo "date=$(date +'%Y-%m-%dT%H:%M:%S')" >> "$GITHUB_OUTPUT"
 
       - name: Announce on Discord (Main)
-        uses: tsickert/discord-webhook@v6.0.0
+        uses: tsickert/discord-webhook@v7.0.0
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (!contains(github.event.head_commit.message, '[skip ci]') || contains(github.event.head_commit.message, '[ci skip]')) && (!contains(github.event.head_commit.message, '[skip modrinth]') || contains(github.event.head_commit.message, '[ci skip modrinth]'))
         with:
           webhook-url: ${{ secrets.DISCORD_WEBHOOK }}
@@ -127,7 +121,7 @@ jobs:
           embed-timestamp: '${{ steps.date.outputs.date }}'
 
       - name: Announce on Discord (Plus)
-        uses: tsickert/discord-webhook@v6.0.0
+        uses: tsickert/discord-webhook@v7.0.0
         if: github.ref == 'refs/heads/paper-chan-optimized-plus' && github.event_name != 'pull_request' && (!contains(github.event.head_commit.message, '[skip ci]') || contains(github.event.head_commit.message, '[ci skip]')) && (!contains(github.event.head_commit.message, '[skip modrinth]') || contains(github.event.head_commit.message, '[ci skip modrinth]'))
         with:
           webhook-url: ${{ secrets.DISCORD_WEBHOOK }}

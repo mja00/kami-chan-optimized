@@ -11,11 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Cache packwiz
         id: cache-packwiz
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: packwiz
           key: ${{ runner.os }}-packwiz
@@ -29,13 +29,10 @@ jobs:
         run: ./packwiz modrinth export
       # Now we need to parse our pack.toml file to get some information
       - name: Parse pack.toml version
-        uses: SebRollen/toml-action@v1.2.0
         id: pack_version
-        with:
-          file: pack.toml
-          field: version
+        run: python3 -c "import tomllib; print('value=' + tomllib.load(open('pack.toml', 'rb'))['version'])" >> "$GITHUB_OUTPUT"
       - name: Upload pack
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         id: pr-pack
         with:
           # The path will be something ending in .mrpack
@@ -43,7 +40,7 @@ jobs:
           if-no-files-found: error
           retention-days: 14
       - name: Comment on PR
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             github.rest.issues.createComment({
