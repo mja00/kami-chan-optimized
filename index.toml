@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b11de6681e767c38524543dc14bff41cd7efab58160ef5251bb1f18b42cbe09"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
@@ -36,12 +36,12 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "15b6d751bf0445f2bc104c7bbb109e6d85c556374ee185f06aec7cef053505be"
+hash = "e0ea022f4821064c5ade34905b55a29c72ab2eba006a7ae2e92d25fe8edb1771"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f6891e71bae72578e96113fb1aa00086f0b3cf0cbfb7cec3a3158a1163653191"
+hash = "135b96f5bb7e6d001f9977fa055fcfa5bc28970f19e903d02c77acf924157ab8"
 metafile = true
 
 [[files]]
@@ -55,8 +55,13 @@ hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
+file = "mods/forcecloseworldloadingscreen.pw.toml"
+hash = "86990cc1413e8b433621c8a17641511a653afc3030c669501a21d80984b2582d"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "09b675c378d253c733e8a85d6ca7fcedaed5b2884c909ba5206565433f54302b"
+hash = "4d916140e15d57ad97d6f6dc597ef91f2299eab6d8d5950b3f47dafc8a4da13b"
 metafile = true
 
 [[files]]
@@ -86,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonrise-opt.pw.toml"
-hash = "2fdbb085d4c194e2d66f463cc83f7152ea549cac912c33f9391135f32b44f199"
+hash = "799d99754dfc8451318c4c606ce643449f0e8170726b0c72d17fa612235cb5d6"
 metafile = true
 
 [[files]]

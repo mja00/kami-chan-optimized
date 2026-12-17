@@ -1,12 +1,12 @@
 name = "Kami Chan Optimized"
 author = "mja00"
-version = "24.0.0"
+version = "24.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "bea4434e0c0bbf550679cf56844b5f210179e6c52ed2d97db8e55c488d57575b"
+hash = "edb8941f1a3fecf3d461d8101a08dc1bc62724c5ee0fcfde6e57e54026cd50d6"
 
 [versions]
 fabric = "0.20.1"

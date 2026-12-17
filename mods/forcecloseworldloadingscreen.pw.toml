@@ -1,0 +1,13 @@
+name = "kennytvs-epic-force-close-loading-screen-mod-for-fabric"
+filename = "forcecloseloadingscreen-2.3.8.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/blWBX5n1/versions/whlVilfC/forcecloseloadingscreen-2.3.8.jar"
+hash-format = "sha512"
+hash = "317b2158b80f99a0f1ad057e3c652e0ab3fe8aa4b20320777c0cf4b1d928a08139dda981965d6347e0d93bcc7fe926af3e8c9c9e46a6c644a1f621fcd52b875c"
+
+[update]
+[update.modrinth]
+mod-id = "blWBX5n1"
+version = "whlVilfC"
