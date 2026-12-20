@@ -41,7 +41,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "135b96f5bb7e6d001f9977fa055fcfa5bc28970f19e903d02c77acf924157ab8"
+hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true
 
 [[files]]
@@ -61,7 +61,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "4d916140e15d57ad97d6f6dc597ef91f2299eab6d8d5950b3f47dafc8a4da13b"
+hash = "431a9d8f469a29d86b62fd13d5c7118d688b2764f503a9c11bd3424a50412a31"
 metafile = true
 
 [[files]]
@@ -76,7 +76,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "b347d33f8862defad81f15b01f394a22a9be07b58fa17589919e7f22f6cd0953"
+hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
 metafile = true
 
 [[files]]
@@ -86,12 +86,12 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "ab92f67f7856b449b003113775d0a20a0034878de506c0953689eebe1582926d"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
 file = "mods/moonrise-opt.pw.toml"
-hash = "799d99754dfc8451318c4c606ce643449f0e8170726b0c72d17fa612235cb5d6"
+hash = "b7417d8f97208dad55c5abe897cf5168fcf089cc0d3feba5ba3fa332d758471a"
 metafile = true
 
 [[files]]
@@ -102,6 +102,11 @@ metafile = true
 [[files]]
 file = "mods/noisium.pw.toml"
 hash = "54dd8b88e92786d96c2487b7d6a473fbb7cd4576cec3a543788cfab327ffd623"
+metafile = true
+
+[[files]]
+file = "mods/optigui.pw.toml"
+hash = "6fc26a1446e54ed4b5da339d9a257ef6c96ef3472e14e41fb15a1728b45f2458"
 metafile = true
 
 [[files]]
@@ -121,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "e451730478cd6fe2aa082683304c938b861d6bc2f1103991d0a976cb6662af69"
+hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
 metafile = true
 
 [[files]]
